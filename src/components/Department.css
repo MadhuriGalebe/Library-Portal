@@ -1,0 +1,51 @@
+.department-container {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    margin: 25px 0 40px;
+    justify-items: center;
+}
+
+.book-item {
+    text-align: center;
+}
+
+.book-img {
+    width: 150px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book-item h4 {
+    margin: 12px 0 6px;
+    color: #007bff;
+}
+
+.book-item p {
+    margin: 0;
+    color: #555;
+}
+
+.back-btn {
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #0056b3;
+}
